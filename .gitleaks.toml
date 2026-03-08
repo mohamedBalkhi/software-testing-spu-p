@@ -1,0 +1,13 @@
+title = "GitLeaks Config"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Allowlisted patterns"
+paths = [
+  '''\.gitleaks\.toml''',
+  '''requirements\.txt''',
+  '''scripts/restore_secrets\.sh''',
+  '''README\.md''',
+]
